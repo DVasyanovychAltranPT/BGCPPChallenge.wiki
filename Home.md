@@ -9,4 +9,4 @@ The steps to test the developed challenge will be the following:
 6. docker exec -it <container> /bin/bash
 7. <execute steps to setup required libraries to compile and execute the program mentioned in the Readme.md>
 8. g++ <source code file(s)> -o <executable file> -l <library1> -l <library1>
-9. ./<executable file> <XSD file location>
+9. ./ \<executable file\> <XSD file location>
