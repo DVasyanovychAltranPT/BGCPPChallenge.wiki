@@ -2,7 +2,7 @@ Welcome to the BGCPPChallenge wiki!
 
 The steps to test the developed challenge will be the following: 
 1. git clone \<git repository URL\>
-2. cd <local repository folder>
+2. cd \<local repository folder\>
 3. docker run -d -it gcc /bin/bash
 4. docker ps
 5. docker cp \<source code file\> \<container\>:/\<source code file\>
